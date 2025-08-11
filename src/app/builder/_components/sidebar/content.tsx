@@ -6,7 +6,6 @@ import { useBuilderStore } from "@/store/builder";
 import { Plus, Search } from "lucide-react";
 import { useMemo, useState } from "react";
 import { newInstance, TEMPLATES } from "../templates";
-import type { Section } from "@/type/section";
 import { Button } from "@/components/ui/button";
 
 
@@ -53,7 +52,13 @@ export function SidebarContent() {
 }
 
 
-function LibraryCard({ template, onAdd }: { template: Section; onAdd: () => void }) {
+function LibraryCard({
+  template,
+  onAdd,
+}: {
+  template: typeof TEMPLATES[number];
+  onAdd: () => void;
+}) {
   return (
     <div className="group rounded-lg border bg-background p-3 transition-colors hover:bg-accent">
       <div className="flex items-start justify-between gap-3">

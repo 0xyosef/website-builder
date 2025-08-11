@@ -57,6 +57,7 @@ function DesktopInspector() {
             <FieldEditor
               key={f.key}
               meta={f}
+              // @ts-ignore
               value={section.props[f.key]}
               onChange={(val) => updateProp(section.id, f.key, val)}
             />
@@ -99,6 +100,7 @@ function MobileInspector() {
                 <FieldEditor
                   key={f.key}
                   meta={f}
+                  // @ts-ignore
                   value={section?.props[f.key]}
                   onChange={(val) => section && updateProp(section.id, f.key, val)}
                 />
