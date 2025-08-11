@@ -1,3 +1,15 @@
+# Rekaz Hiring - Website Builder
+
+### 💼 Role
+
+We're hiring **junior to mid-level frontend engineers**, and this take-home assignment is the first step in our hiring process. After reviewing your submission, successful candidates will be interviewed where we'll discuss your technical approach, role responsibilities, and compensation details.
+
+### 🎯 Objective
+
+Your task is to build a **Mini Website Builder** with the following key features:
+
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
