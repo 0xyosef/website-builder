@@ -89,7 +89,7 @@ function MobileInspector() {
             <Settings className="h-4 w-4" />
           </Button>
         </SheetTrigger>
-        <SheetContent side="bottom" className="h-[80vh]">
+        <SheetContent side="bottom" className="h-[80vh] ">
           <SheetHeader>
             <SheetTitle>Inspector</SheetTitle>
             {template && <div className="text-xs text-muted-foreground">{template.label}</div>}
