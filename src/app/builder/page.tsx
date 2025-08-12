@@ -11,13 +11,11 @@ export default function Page() {
 			<section className="min-w-0 bg-muted/20">
 				<div className="h-full w-full overflow-auto grid grid-cols-1 md:grid-cols-[7fr_3fr]">
 					<CanvasPreview />
-                   <div className="hidden md:block border-l border-muted/40">
+                   <div className="md:block border-l border-muted/40">
                         <Inspector />
                    </div>
 				</div>
 			</section>
-			{/* Mobile Inspector - should appear on mobile */}
-			<Inspector />
 		</div>
 	);
 }
